@@ -32,6 +32,7 @@
 #include "ipa_nat_utils.h"
 
 #include "ipa_nat_map.h"
+#include <utility>
 
 static std::map<uint32_t, uint32_t> map_array[MAP_NUM_MAX];
 
